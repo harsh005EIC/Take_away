@@ -1,0 +1,4 @@
+Wed May 13 09:34:35 2026 - USER: user1, OPERATION: READ, FILE: test1.txt
+Wed May 13 09:34:35 2026 - USER: user2, OPERATION: WRITE, FILE: test2.txt
+Wed May 13 09:34:35 2026 - USER: testuser, OPERATION: ENCRYPT, FILE: secret.txt
+Wed May 13 09:34:35 2026 - USER: user1, OPERATION: DELETE, FILE: oldfile.txt

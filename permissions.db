@@ -1,0 +1,6 @@
+test1.txt:user1:rwd
+empty.txt:user1:rwd
+test2.txt:user1:rwd
+append_test.txt:user1:rwd
+delete_test.txt:user1:rwd
+delete_test2.txt:user1:rwd
